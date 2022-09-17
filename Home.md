@@ -15,7 +15,7 @@ Project link : [https://github.com/users/PragnyaKalvakol/projects/1/views/1?layo
 <p> As a team we have designed the flowchart and web page templates for the applictaion.</p>
 <p> Designed login page and ER Diagram. </p>
 
-######## Entities are : 
+###### Entities are : 
 <ol>
 Admin
 Restaurant
