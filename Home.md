@@ -14,3 +14,12 @@ Project link : [https://github.com/users/PragnyaKalvakol/projects/1/views/1?layo
 <p> We had a talk with the on-campus food stalls and gathered information about the leftover food details and also started to work on the database connections.</p>
 <p> As a team we have designed the flowchart and web page templates for the applictaion.</p>
 <p> Designed login page and ER Diagram. </p>
+
+######## Entities are : 
+<ol>
+Admin
+Restaurant
+Orphanage
+Location
+Volunteer
+</ol>
