@@ -20,6 +20,5 @@ Project link : [https://github.com/users/PragnyaKalvakol/projects/1/views/1?layo
 - Restaurant
 - Orphanage
 - Associative entity : Food
-- Location
 - Volunteer
 - Food Request
