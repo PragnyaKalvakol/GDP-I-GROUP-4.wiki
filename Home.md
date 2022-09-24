@@ -3,17 +3,44 @@
 *The food remaining from hotels and restaurants may be collected and given to those in need with the help of this android-based food waste management system. Through this program, NGOs that support underprivileged communities in their fight against malnutrition and starvation can request food from restaurants and hotels.*
 
 ### Discussions
-<p> As a team we decided the project and project name and roles and responsibilities of each team member. Research on few other similar sites related to our project was done to get additional information and to gather all the requirements needed to create website. Decided what all modules to be added in application and started working on how to implement modules in web page. </p>
-<p> We have gathered required information related to the food leftover from the restuarants. Research on the similar applications and websitescfor the project. Started to learn how to implememt pop up notifications. Gathered information about orphanages. </p>
-<p> Decided to implement chatbot and pop up notifications. Chatbot assists the users and notifications helps the users to notify the information related to the leftover food.</p>
-<p> As a team member am working on the enrollment forms for both restuarants and orphanages. Learning new things on the Maps. Research on some related modules. Collected required information on food leftovers from sources.</p>
 
 Project link : [https://github.com/users/PragnyaKalvakol/projects/1/views/1?layout=board](https://github.com/users/PragnyaKalvakol/projects/1/views/1?layout=board)
 
-<p> We had managed to gather some essential data about attributes and functions from similar apps. Entity model relationships for both the Restaurant and the Orphanage have been prepared. </p>
-<p> We had a talk with the on-campus food stalls and gathered information about the leftover food details and also started to work on the database connections.</p>
-<p> As a team we have designed the flowchart and web page templates for the applictaion.</p>
-<p> Designed login page and ER Diagram. </p>
+**09-23-2022 (Friday)**
+
+Work on brodcasting notifications.
+Learing how to utilize power automate to send notifications.
+
+
+**09-21-2022 (Wednesday)**
+
+Every team member should be able to check and make changes in Azure account though it is one's account.
+We can create tenant account and access all the services.
+Worked on cosmos db connectivity to store the data using HTTP trigger (post function).
+_Action Items:_
+1) Create Login Page and Enrollment forms.
+2) Integrate these pages.
+
+
+**09-19-2022 (Monday)**
+
+Worked on azure active directory and linked sign in and sign up pages using user flows.
+_Action items:_
+Work on next pages.
+Use distributed database. 
+Work on functionality of created pages.
+
+**9/14/2022 (Wednesday)**
+1.	Work on web application first and later work on android application.
+2.	Discussed entities and its attributes
+3.	Need to work on ER diagram
+4.	Focus on functionality not more on UI.
+5.	Prototypes for web application.
+6.	Regarding GitHub, we need to add table of contents and modify readme file.
+7.	We need notes and timestamps in the wiki.
+8.	Can you dummy data to test the application.
+9.	Keep talking to restaurants in loop.
+10.	Need to work on chatbot.
 
 ###### Entities are :  
 - Admin
@@ -22,3 +49,11 @@ Project link : [https://github.com/users/PragnyaKalvakol/projects/1/views/1?layo
 - Associative entity : Food
 - Volunteer
 - Food Request
+
+<p> As a team we decided the project and project name and roles and responsibilities of each team member. Research on few other similar sites related to our project was done to get additional information and to gather all the requirements needed to create website. Decided what all modules to be added in application and started working on how to implement modules in web page. </p>
+<p> We have gathered required information related to the food leftover from the restuarants. Research on the similar applications and websitescfor the project. Started to learn how to implememt pop up notifications. Gathered information about orphanages. </p>
+<p> Decided to implement chatbot and pop up notifications. Chatbot assists the users and notifications helps the users to notify the information related to the leftover food.</p>
+<p> As a team member am working on the enrollment forms for both restuarants and orphanages. Learning new things on the Maps. Research on some related modules. Collected required information on food leftovers from sources.</p>
+
+<p> We had managed to gather some essential data about attributes and functions from similar apps. Entity model relationships for both the Restaurant and the Orphanage have been prepared. </p>
+<p> We had a talk with the on-campus food stalls and gathered information about the leftover food details and also started to work on the database connections.</p>
