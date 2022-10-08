@@ -6,7 +6,7 @@
 
 Project link : [https://github.com/users/PragnyaKalvakol/projects/1/views/1?layout=board](https://github.com/users/PragnyaKalvakol/projects/1/views/1?layout=board)
 
-**10-07-2022 (Wednesday)**
+**10-05-2022 (Wednesday)**
 
 Geared up for a session on left overs on wheels.
 
