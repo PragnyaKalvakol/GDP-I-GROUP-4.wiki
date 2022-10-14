@@ -4,6 +4,8 @@
 ### Table of Contents
 - ##### [Introduction]() 
 - ##### [Project Link]()
+- ##### [10-14-2022 (Friday)]()
+- ##### [10-12-2022 (Wednesday)]()
 - ##### [10-05-2022 (Wednesday)]()
 - ##### [09-28-2022 (Wednesday)]()
 - ##### [09-23-2022 (Friday)]()
@@ -11,9 +13,6 @@
 - ##### [09-19-2022 (Monday)]()
 - ##### [9/14/2022 (Wednesday)]()
 - ##### [Entities]()
-- ##### []() 
-- ##### []()
-- ##### []()
 
 #### Project Link
 
@@ -21,6 +20,27 @@ Project link : [https://github.com/users/PragnyaKalvakol/projects/1/views/1?layo
 
 
 ### Discussions 
+
+#### 10-14-2022 (Friday)
+
+Solve errors faced in chatbot.<br>
+Focus more on functionalities.<br>
+Focus on restaurant and orphanage UI pages.<br>
+Add table of contents in wiki page.
+
+**Action Items:**<br>
+Work on chatbot.<br>
+Solve problems occured on retriving data.<br>
+Show how restaurants and orphanges communicate.
+
+#### 10-12-2022 (Wednesday)
+
+Check previous action items and work on it.<br>
+Work only on centralized database.<br>
+Do not work on distributed database.<br>
+It costs for broadcasting notifications.<br>
+One can add other users to manage accounts.
+
 
 #### 10-05-2022 (Wednesday)
 
