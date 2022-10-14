@@ -1,26 +1,42 @@
 ***Welcome to the Left Over On Wheels wiki!***
 
-*The food remaining from hotels and restaurants may be collected and given to those in need with the help of this android-based food waste management system. Through this program, NGOs that support underprivileged communities in their fight against malnutrition and starvation can request food from restaurants and hotels.*
 
-### Discussions
+### Table of Contents
+- ##### [Introduction]() 
+- ##### [Project Link]()
+- ##### [10-05-2022 (Wednesday)]()
+- ##### [09-28-2022 (Wednesday)]()
+- ##### [09-23-2022 (Friday)]()
+- ##### [09-21-2022 (Wednesday)]()
+- ##### [09-19-2022 (Monday)]()
+- ##### [9/14/2022 (Wednesday)]()
+- ##### [Entities]()
+- ##### []() 
+- ##### []()
+- ##### []()
+
+#### Project Link
 
 Project link : [https://github.com/users/PragnyaKalvakol/projects/1/views/1?layout=board](https://github.com/users/PragnyaKalvakol/projects/1/views/1?layout=board)
 
-**10-05-2022 (Wednesday)**
+
+### Discussions 
+
+#### 10-05-2022 (Wednesday)
 
 Geared up for a session on left overs on wheels.
 
-**09-28-2022 (Wednesday)**
+#### 09-28-2022 (Wednesday)
 
 Geared up for a session on Azure, Azure Active Directory, B2C, CosmosDB, and Azure Functions.
 
-**09-23-2022 (Friday)**
+#### 09-23-2022 (Friday)
 
 Work on brodcasting notifications.
 Learing how to utilize power automate to send notifications.
 
 
-**09-21-2022 (Wednesday)**
+#### 09-21-2022 (Wednesday)
 
 Every team member should be able to check and make changes in Azure account though it is one's account.
 We can create tenant account and access all the services.
@@ -30,7 +46,7 @@ _Action Items:_
 2) Integrate these pages.
 
 
-**09-19-2022 (Monday)**
+#### 09-19-2022 (Monday)
 
 Worked on azure active directory and linked sign in and sign up pages using user flows.
 _Action items:_
@@ -38,7 +54,7 @@ Work on next pages.
 Use distributed database. 
 Work on functionality of created pages.
 
-**9/14/2022 (Wednesday)**
+#### 9/14/2022 (Wednesday)
 1.	Work on web application first and later work on android application.
 2.	Discussed entities and its attributes
 3.	Need to work on ER diagram
@@ -50,7 +66,7 @@ Work on functionality of created pages.
 9.	Keep talking to restaurants in loop.
 10.	Need to work on chatbot.
 
-###### Entities are :  
+#### Entities are :  
 - Admin
 - Restaurant
 - Orphanage
