@@ -21,6 +21,16 @@ Project link : [https://github.com/users/PragnyaKalvakol/projects/1/views/1?layo
 
 ### Discussions 
 
+
+#### 10-24-2022 (Monday)
+
+Difference between registered user and normal user.<br>
+Align topics in chatbot vertically like a stack.<br>
+How tracing of location is possible in website?<br>
+Sharing of notifications using chatbot.<br>
+How can a client can use azure account?<br>
+Deployement of application to others to give it to real clients.<br>
+
 #### 10-14-2022 (Friday)
 
 Solve errors faced in chatbot.<br>
