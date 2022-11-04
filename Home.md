@@ -4,6 +4,7 @@
 ### Table of Contents
 - ##### [Introduction](https://github.com/PragnyaKalvakol/GDP-I-GROUP-4/wiki#introduction-1) 
 - ##### [Project Link](https://github.com/PragnyaKalvakol/GDP-I-GROUP-4/wiki#project-link-1)
+- ##### [11-02-2022 (Wednesday)]()
 - ##### [10-24-2022 (Monday)](https://github.com/PragnyaKalvakol/GDP-I-GROUP-4/wiki#10-24-2022-monday)
 - ##### [10-14-2022 (Friday)](https://github.com/PragnyaKalvakol/GDP-I-GROUP-4/wiki#10-14-2022-friday-1)
 - ##### [10-12-2022 (Wednesday)](https://github.com/PragnyaKalvakol/GDP-I-GROUP-4/wiki#10-12-2022-wednesday-1)
@@ -22,6 +23,8 @@ Project link : [https://github.com/users/PragnyaKalvakol/projects/1/views/1?layo
 
 ### Discussions 
 
+#### 11-02-2022 (Wednesday)
+Geared up for workshop 02 presentation.
 
 #### 10-24-2022 (Monday)
 
