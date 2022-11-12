@@ -49,7 +49,7 @@ Show how restaurants and orphanges communicate.
 
 #### 10-12-2022 (Wednesday)
 
-Check previous action items and work on it.<br>
+Check previous action items and work on it<br>
 Work only on centralized database.<br>
 Do not work on distributed database.<br>
 It costs for broadcasting notifications.<br>
