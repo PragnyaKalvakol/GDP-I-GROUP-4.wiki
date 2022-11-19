@@ -23,6 +23,18 @@ Project link : [https://github.com/users/PragnyaKalvakol/projects/1/views/1?layo
 
 ### Discussions 
 
+
+#### 11-16-2022 (Wednesday)
+Work on connection string for database.<br>
+Does firebase work?<br>
+Problems with sdk versions.<br>
+Cannot work on maps with latest versions on sdk.<br>
+Set permissions properly to fetch locations.<br>
+Research on RDS.<br>
+Create branch and push code in github.<br>
+Change swtiched things from web application to andriod in wiki, table of contents and project board.
+
+
 #### 11-02-2022 (Wednesday)
 Geared up for workshop 02 presentation.
 
